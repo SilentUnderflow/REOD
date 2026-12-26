@@ -1,6 +1,6 @@
 # REOD: distributed spacetime reconstruction through distributed observation
 
-Pablo Ferreira Mendes Cunha (SilentUnderflow) · Working version 0.2 · December 26, 2026
+Pablo F. Mendes (SilentUnderflow) · Working version 0.2 · December 26, 2026
 
 *Também disponível em [português](../pt-BR/REOD.md).*
 
@@ -223,7 +223,7 @@ The next step is the first stage of the methodology: simulating the geometry of 
 
 ## Statement on the use of artificial intelligence
 
-Generative artificial intelligence tools were used to discuss the idea, suggest the name REOD, organize and translate the text, and search for references. The questions and intuitions identified in section 3 as the author's reasoning are those of Pablo Ferreira Mendes Cunha, who is responsible for the final content.
+Generative artificial intelligence tools were used to discuss the idea, suggest the name REOD, organize and translate the text, and search for references. The questions and intuitions identified in section 3 as the author's reasoning are those of Pablo F. Mendes, who is responsible for the final content.
 
 ## References
 

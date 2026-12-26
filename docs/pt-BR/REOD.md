@@ -1,6 +1,6 @@
 # REOD: reconstrução espaço-temporal por observação distribuída
 
-Pablo Ferreira Mendes Cunha (SilentUnderflow) · Versão de trabalho 0.2 · 26 de dezembro de 2026
+Pablo F. Mendes (SilentUnderflow) · Versão de trabalho 0.2 · 26 de dezembro de 2026
 
 *Also available in [English](../en/REOD.md).*
 
@@ -229,7 +229,7 @@ O próximo passo é a primeira etapa da metodologia: simular a geometria de A, B
 
 ## Declaração de uso de inteligência artificial
 
-Ferramentas de inteligência artificial generativa foram usadas para discutir a ideia, sugerir o nome REOD, organizar e traduzir o texto e buscar referências. As perguntas e intuições identificadas na seção 3 como raciocínio do autor são de Pablo Ferreira Mendes Cunha, responsável pelo conteúdo final.
+Ferramentas de inteligência artificial generativa foram usadas para discutir a ideia, sugerir o nome REOD, organizar e traduzir o texto e buscar referências. As perguntas e intuições identificadas na seção 3 como raciocínio do autor são de Pablo F. Mendes, responsável pelo conteúdo final.
 
 ## Referências
 

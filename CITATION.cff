@@ -6,8 +6,8 @@ date-released: 2026-12-26
 license: CC-BY-4.0
 repository-code: "https://github.com/SilentUnderflow/REOD"
 authors:
-  - family-names: "Cunha"
-    given-names: "Pablo Ferreira Mendes"
+  - family-names: "Mendes"
+    given-names: "Pablo F."
     alias: "SilentUnderflow"
 abstract: "Conceptual proposal exploring whether observers at different distances, receiving light from the same astronomical object emitted at different epochs, can combine their records to study the object's history."
 keywords:
