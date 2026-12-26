@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440">
+  <rect width="800" height="440" fill="#0b1020" rx="8"/>
+  <text x="400" y="34" fill="#e6edf3" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Past Light Cone &amp; Causality Constraint</text>
+  <text x="400" y="54" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="12" text-anchor="middle">Information propagates at v &#8804; c. An observer at event P only accesses events on/inside its past light cone.</text>
+
+  <!-- Axes -->
+  <line x1="400" y1="380" x2="400" y2="72" stroke="#6e7681" stroke-width="1.5"/>
+  <polygon points="400,72 395,82 405,82" fill="#6e7681"/>
+  <text x="415" y="88" fill="#c9d1d9" font-family="system-ui, -apple-system, sans-serif" font-size="12">Time (ct)</text>
+
+  <line x1="120" y1="225" x2="680" y2="225" stroke="#6e7681" stroke-width="1.5"/>
+  <polygon points="685,225 675,220 675,230" fill="#6e7681"/>
+  <text x="680" y="244" fill="#c9d1d9" font-family="system-ui, -apple-system, sans-serif" font-size="12" text-anchor="end">Space (x)</text>
+
+  <!-- Future light cone -->
+  <polygon points="400,225 270,95 530,95" fill="#1f6feb" fill-opacity="0.14" stroke="#58a6ff" stroke-width="1.5"/>
+  <rect x="335" y="109" width="130" height="18" fill="#0d1d3b"/>
+  <text x="400" y="122" fill="#58a6ff" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Future Light Cone</text>
+
+  <!-- Past light cone -->
+  <polygon points="400,225 245,380 555,380" fill="#8957e5" fill-opacity="0.20" stroke="#bc8cff" stroke-width="2"/>
+  <rect x="325" y="326" width="150" height="38" fill="#23204a"/>
+  <text x="400" y="340" fill="#d2a8ff" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Past Light Cone</text>
+  <text x="400" y="357" fill="#c9d1d9" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" text-anchor="middle">(Causally accessible past)</text>
+
+  <!-- Event P -->
+  <circle cx="400" cy="225" r="7" fill="#f0883e" stroke="#ffffff" stroke-width="2"/>
+  <text x="415" y="218" fill="#f0883e" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold">Observation Event P (Here &amp; Now)</text>
+
+  <!-- Elsewhere -->
+  <text x="190" y="200" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="middle">Causally Disconnected</text>
+  <text x="190" y="215" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" text-anchor="middle">(Spacelike separation)</text>
+  <text x="640" y="290" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="middle">Causally Disconnected</text>
+  <text x="640" y="305" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" text-anchor="middle">(Spacelike separation)</text>
+
+  <!-- Light ray example -->
+  <circle cx="295" cy="330" r="5" fill="#3fb950"/>
+  <line x1="295" y1="330" x2="400" y2="225" stroke="#3fb950" stroke-width="2"/>
+  <text x="275" y="328" fill="#3fb950" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="end">Emission at C</text>
+
+  <!-- Footer -->
+  <text x="400" y="418" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" text-anchor="middle">REOD v0.2 — No faster-than-light signaling, no causality violation, no arbitrary recovery of lost events.</text>
+</svg>

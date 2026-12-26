@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <rect width="800" height="420" fill="#0b1020" rx="8"/>
+  <text x="400" y="36" fill="#e6edf3" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">REOD — Modelo de Observação A/B/C (propagação direta e indireta)</text>
+  <text x="400" y="55" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="12" text-anchor="middle">Desigualdade triangular: d_CB + d_BA &gt;= d_CA  |  Atraso adicional: &#916;t = (d_CB + d_BA &#8722; d_CA) / c</text>
+
+  <!-- Direct path C -> A -->
+  <line x1="650" y1="260" x2="150" y2="260" stroke="#58a6ff" stroke-width="3" stroke-dasharray="none"/>
+  <polygon points="176.0,260.0 191.0,253.0 191.0,267.0" fill="#58a6ff"/>
+  <text x="400" y="290" fill="#58a6ff" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Caminho direto: C &#8594; A  (comprimento d_CA, t_direto = d_CA / c)</text>
+
+  <!-- Indirect path C -> B -> A -->
+  <line x1="650" y1="260" x2="360" y2="120" stroke="#f0883e" stroke-width="2.5" stroke-dasharray="8,5"/>
+  <polygon points="383.4,131.3 400.0,131.5 393.9,144.1" fill="#f0883e"/>
+  <text x="560" y="172" fill="#f0883e" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">d_CB (C &#8594; B)</text>
+
+  <line x1="360" y1="120" x2="150" y2="260" stroke="#f0883e" stroke-width="2.5" stroke-dasharray="8,5"/>
+  <polygon points="171.6,245.6 180.2,231.4 188.0,243.1" fill="#f0883e"/>
+  <text x="215" y="172" fill="#f0883e" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">d_BA (B &#8594; A)</text>
+
+  <!-- Nodes -->
+  <circle cx="150" cy="260" r="24" fill="#1f6feb" stroke="#a5d6ff" stroke-width="2.5"/>
+  <text x="150" y="266" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">A</text>
+  <text x="150" y="308" fill="#e6edf3" font-family="system-ui, -apple-system, sans-serif" font-size="12" text-anchor="middle">Observador principal</text>
+  <text x="150" y="324" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="middle">(inicialmente, a Terra)</text>
+
+  <circle cx="360" cy="120" r="24" fill="#d29922" stroke="#f8e3a1" stroke-width="2.5"/>
+  <text x="360" y="126" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">B</text>
+  <text x="360" y="77" fill="#e6edf3" font-family="system-ui, -apple-system, sans-serif" font-size="12" text-anchor="middle">Ponto intermediário</text>
+  <text x="360" y="91" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="10" text-anchor="middle">(refletor ou observatório ativo)</text>
+
+  <circle cx="650" cy="260" r="28" fill="#8957e5" stroke="#d2a8ff" stroke-width="2.5"/>
+  <text x="650" y="266" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" text-anchor="middle">C</text>
+  <text x="650" y="308" fill="#e6edf3" font-family="system-ui, -apple-system, sans-serif" font-size="12" text-anchor="middle">Objeto observado</text>
+  <text x="650" y="324" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="11" text-anchor="middle">(planeta, estrela, galáxia ou Terra)</text>
+
+  <!-- Footer -->
+  <rect x="40" y="352" width="720" height="46" fill="#161b22" stroke="#30363d" rx="6"/>
+  <text x="400" y="372" fill="#c9d1d9" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" text-anchor="middle">O caminho indireto aumenta o tempo total de propagação; ele não gera, por si só, informação histórica nova.</text>
+  <text x="400" y="388" fill="#8b949e" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" text-anchor="middle">REOD v0.2 — Proposta conceitual | Pablo Ferreira Mendes Cunha (@SilentUnderflow)</text>
+</svg>

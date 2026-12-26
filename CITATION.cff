@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use or adapt this work, please cite it as below."
+title: "REOD: Distributed Spacetime Reconstruction through Distributed Observation"
+version: "0.2"
+date-released: 2026-12-26
+license: CC-BY-4.0
+repository-code: "https://github.com/SilentUnderflow/REOD"
+authors:
+  - family-names: "Cunha"
+    given-names: "Pablo Ferreira Mendes"
+    alias: "SilentUnderflow"
+abstract: "Conceptual proposal exploring whether observers at different distances, receiving light from the same astronomical object emitted at different epochs, can combine their records to study the object's history."
+keywords:
+  - astronomy
+  - distributed observation
+  - light-travel time
+  - light echo
+  - conceptual proposal
